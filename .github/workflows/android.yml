@@ -35,7 +35,7 @@ jobs:
 
       - name: Build JRE shim jars
         run: |
-          ./scripts/languagelist_updater.sh
+          bash ./scripts/languagelist_updater.sh
           gradle :jre_lwjgl3glfw:build --no-daemon
 
       - name: Set up JDK 17
