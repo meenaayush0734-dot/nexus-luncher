@@ -7,14 +7,13 @@
 	android:layout_height="match_parent"
 	android:background="@color/background_app">
 
-	<!-- left rail: nexus style menu -->
 	<LinearLayout
 		android:id="@+id/nexus_rail"
-		android:layout_width="168dp"
+		android:layout_width="176dp"
 		android:layout_height="0dp"
 		android:orientation="vertical"
 		android:background="@color/background_bottom_bar"
-		android:padding="10dp"
+		android:padding="9dp"
 		app:layout_constraintTop_toTopOf="parent"
 		app:layout_constraintBottom_toBottomOf="parent"
 		app:layout_constraintStart_toStartOf="parent">
@@ -25,15 +24,15 @@
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
 			android:layout_weight="1"
-			android:layout_marginBottom="6dp"
+			android:layout_marginBottom="5dp"
 			android:gravity="center_vertical|start"
-			android:paddingStart="12dp"
+			android:paddingStart="10dp"
 			android:paddingEnd="8dp"
 			android:text="@string/mcl_tab_wiki"
 			android:textAllCaps="false"
-			android:textSize="12sp"
-			android:drawableStart="@drawable/ic_menu_news"
-			android:drawablePadding="8dp" />
+			android:textSize="11sp"
+			android:drawableStart="@drawable/ic_nexus_news"
+			android:drawablePadding="9dp" />
 
 		<Button
 			android:id="@+id/discord_button"
@@ -41,15 +40,15 @@
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
 			android:layout_weight="1"
-			android:layout_marginBottom="6dp"
+			android:layout_marginBottom="5dp"
 			android:gravity="center_vertical|start"
-			android:paddingStart="12dp"
+			android:paddingStart="10dp"
 			android:paddingEnd="8dp"
 			android:text="@string/mcl_button_discord"
 			android:textAllCaps="false"
-			android:textSize="12sp"
-			android:drawableStart="@drawable/ic_discord"
-			android:drawablePadding="8dp" />
+			android:textSize="11sp"
+			android:drawableStart="@drawable/ic_nexus_discord"
+			android:drawablePadding="9dp" />
 
 		<Button
 			android:id="@+id/custom_control_button"
@@ -57,15 +56,31 @@
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
 			android:layout_weight="1"
-			android:layout_marginBottom="6dp"
+			android:layout_marginBottom="5dp"
 			android:gravity="center_vertical|start"
-			android:paddingStart="12dp"
+			android:paddingStart="10dp"
 			android:paddingEnd="8dp"
 			android:text="@string/mcl_option_customcontrol"
 			android:textAllCaps="false"
-			android:textSize="12sp"
-			android:drawableStart="@drawable/ic_menu_custom_controls"
-			android:drawablePadding="8dp" />
+			android:textSize="11sp"
+			android:drawableStart="@drawable/ic_nexus_gamepad"
+			android:drawablePadding="9dp" />
+
+		<Button
+			android:id="@+id/mods_button"
+			style="@style/LauncherMenuButton"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="1"
+			android:layout_marginBottom="5dp"
+			android:gravity="center_vertical|start"
+			android:paddingStart="10dp"
+			android:paddingEnd="8dp"
+			android:text="Mods"
+			android:textAllCaps="false"
+			android:textSize="11sp"
+			android:drawableStart="@drawable/ic_nexus_mods"
+			android:drawablePadding="9dp" />
 
 		<Button
 			android:id="@+id/install_jar_button"
@@ -73,15 +88,15 @@
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
 			android:layout_weight="1"
-			android:layout_marginBottom="6dp"
+			android:layout_marginBottom="5dp"
 			android:gravity="center_vertical|start"
-			android:paddingStart="12dp"
+			android:paddingStart="10dp"
 			android:paddingEnd="8dp"
 			android:text="@string/main_install_jar_file"
 			android:textAllCaps="false"
-			android:textSize="12sp"
-			android:drawableStart="@drawable/ic_menu_install_jar"
-			android:drawablePadding="8dp" />
+			android:textSize="11sp"
+			android:drawableStart="@drawable/ic_nexus_install"
+			android:drawablePadding="9dp" />
 
 		<Button
 			android:id="@+id/share_logs_button"
@@ -89,15 +104,15 @@
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
 			android:layout_weight="1"
-			android:layout_marginBottom="6dp"
+			android:layout_marginBottom="5dp"
 			android:gravity="center_vertical|start"
-			android:paddingStart="12dp"
+			android:paddingStart="10dp"
 			android:paddingEnd="8dp"
 			android:text="@string/main_share_logs"
 			android:textAllCaps="false"
-			android:textSize="12sp"
-			android:drawableStart="@android:drawable/ic_menu_share"
-			android:drawablePadding="8dp" />
+			android:textSize="11sp"
+			android:drawableStart="@drawable/ic_nexus_logs"
+			android:drawablePadding="9dp" />
 
 		<Button
 			android:id="@+id/open_files_button"
@@ -106,16 +121,15 @@
 			android:layout_height="0dp"
 			android:layout_weight="1"
 			android:gravity="center_vertical|start"
-			android:paddingStart="12dp"
+			android:paddingStart="10dp"
 			android:paddingEnd="8dp"
 			android:text="@string/mcl_button_open_directory"
 			android:textAllCaps="false"
-			android:textSize="12sp"
-			android:drawableStart="@drawable/ic_folder"
-			android:drawablePadding="8dp" />
+			android:textSize="11sp"
+			android:drawableStart="@drawable/ic_nexus_folder"
+			android:drawablePadding="9dp" />
 	</LinearLayout>
 
-	<!-- right pane: version + play -->
 	<View
 		android:id="@+id/_background_display_view"
 		android:layout_width="0dp"
@@ -130,7 +144,7 @@
 	<com.kdt.mcgui.mcVersionSpinner
 		android:id="@+id/mc_version_spinner"
 		android:layout_width="0dp"
-		android:layout_height="56dp"
+		android:layout_height="60dp"
 		android:layout_marginStart="16dp"
 		android:layout_marginEnd="8dp"
 		android:layout_marginTop="14dp"
@@ -144,10 +158,10 @@
 
 	<ImageButton
 		android:id="@+id/edit_profile_button"
-		android:layout_width="52dp"
-		android:layout_height="52dp"
+		android:layout_width="54dp"
+		android:layout_height="54dp"
 		android:layout_marginEnd="16dp"
-		android:layout_marginTop="16dp"
+		android:layout_marginTop="17dp"
 		android:background="?android:attr/selectableItemBackground"
 		android:src="@drawable/ic_edit_profile"
 		app:layout_constraintTop_toTopOf="parent"
@@ -156,7 +170,7 @@
 	<com.kdt.mcgui.MineButton
 		android:id="@+id/play_button"
 		android:layout_width="0dp"
-		android:layout_height="72dp"
+		android:layout_height="76dp"
 		android:layout_marginStart="16dp"
 		android:layout_marginEnd="16dp"
 		android:layout_marginBottom="16dp"
