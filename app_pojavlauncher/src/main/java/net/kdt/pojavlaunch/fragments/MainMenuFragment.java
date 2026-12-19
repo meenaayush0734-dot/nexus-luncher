@@ -46,6 +46,12 @@ public class MainMenuFragment extends Fragment {
         Button mShareLogsButton = view.findViewById(R.id.share_logs_button);
         Button mOpenDirectoryButton = view.findViewById(R.id.open_files_button);
         Button mModsButton = view.findViewById(R.id.mods_button);
+        android.widget.TextView mRamValue = view.findViewById(R.id.ram_value);
+        android.widget.TextView mInstalled = view.findViewById(R.id.installed_value);
+        android.view.View mModsShortcut = view.findViewById(R.id.mods_shortcut);
+        if (mRamValue != null) mRamValue.setText(net.kdt.pojavlaunch.prefs.LauncherPreferences.PREF_RAM_ALLOCATION + " MB");
+        if (mModsShortcut != null) mModsShortcut.setOnClickListener(v -> Tools.swapFragment(requireActivity(), SearchModFragment.class, SearchModFragment.TAG, null));
+        if (mInstalled != null) { try { java.io.File vd = new java.io.File(Tools.DIR_GAME_NEW, "versions"); String[] vs = vd.list(); mInstalled.setText(vs == null || vs.length == 0 ? "Koi version nahi" : android.text.TextUtils.join("\n", java.util.Arrays.copyOf(vs, Math.min(vs.length, 3)))); } catch (Throwable t) { mInstalled.setText("-"); } }
 
         ImageButton mEditProfileButton = view.findViewById(R.id.edit_profile_button);
         Button mPlayButton = view.findViewById(R.id.play_button);
