@@ -23,7 +23,9 @@
     </style>
 
     <style name="LauncherMenuButton" parent="Widget.AppCompat.Button">
-        <item name="android:background">?android:attr/selectableItemBackground</item>
+        <item name="android:background">@drawable/nexus_card</item>
+        <item name="android:textColor">#F2F2F7</item>
+        <item name="android:layout_marginTop">@dimen/_6sdp</item>
     </style>
 
     <style name="LauncherMenuButton.Universal" parent="LauncherMenuButton">
